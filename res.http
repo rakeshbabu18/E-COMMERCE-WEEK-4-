@@ -1,0 +1,34 @@
+GET http://localhost:5000/products-api/products
+
+
+###
+POST http://localhost:5000/products-api/products
+Content-Type: application/json
+
+{
+    "name":"Laptop",
+    "price":10000,
+    "brand":"HP"
+}
+
+###
+GET http://localhost:5000/users-api/users
+
+###
+POST http://localhost:5000/users-api/users
+Content-Type: application/json
+
+{
+    "name":"rakesh",
+    "email":"r@gmail.com",
+    "password":"123456",
+    "cart":[]
+}
+
+
+
+###
+PUT http://localhost:5000/users-api/user-cart/user-id/698187bc672f7bb880ac7718/product-id/698187f8672f7bb880ac771e
+
+###
+GET http://localhost:5000/users-api/users/698187bc672f7bb880ac7718
